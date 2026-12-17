@@ -15,10 +15,8 @@ End-to-end data analytics project: **Python** (cleaning and feature engineering)
 - [Recommendations](#recommendations)
 - [Decisions for management](#decisions-for-management)
 - [Limitations and next steps](#limitations-and-next-steps)
-- [Repository structure](#repository-structure)
-- [How to run](#how-to-run)
 - [Tools used](#tools-used)
-- [Author](#author)
+
 
 ## Project backstory
 A leading retail company noticed that purchasing patterns are changing across demographics, product categories and sales channels (online vs. offline). Management wants to understand which factors (discounts, reviews, seasons, payment preferences) drive consumer decisions and repeat purchases, in order to improve sales, customer satisfaction and long-term loyalty.
@@ -43,6 +41,8 @@ A leading retail company noticed that purchasing patterns are changing across de
 | 2. Store | Python + SQL database | Loaded the cleaned DataFrame into a MySQL database |
 | 3. Analyze | SQL | Answered 10 business questions |
 | 4. Visualize | Power BI | Built a dashboard with filters for subscription status, gender, product category and shipping type |
+
+![Project flow](project_flow.png)
 
 ## SQL analysis
 | # | Business question | SQL techniques | Result |
