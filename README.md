@@ -42,7 +42,9 @@ A leading retail company noticed that purchasing patterns are changing across de
 | 3. Analyze | SQL | Answered 10 business questions |
 | 4. Visualize | Power BI | Built a dashboard with filters for subscription status, gender, product category and shipping type |
 
+
 ![Project flow](project_flow.png)
+
 
 ## SQL analysis
 | # | Business question | SQL techniques | Result |
